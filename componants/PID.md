@@ -1,27 +1,27 @@
 PID controller.  Accepts temperature readings as input and outputs a duty cycle.
 
 **Attributes:**
->_Input Channel_
+>**_Input Channel_**
 >Sensor object to use for reading temperature values
 
->_Output Channel_  
+>**_Output Channel_**
 >Heating object to recieve PWM
 
->_PID Gains_  
+>**_PID Gains_**  
 >{'Kp': 0.0, 'Ki': 0.0, 'Kd': 0.0,}
 
->_Output Limits_  
+>**_Output Limits_**  
 >{'min': 0, 'max': 100}
 
->_Previous Input Value_  
+>**_Previous Input Value_**  
 >Input value from the previous
 
->_Temperature Setpoint_  
+>**_Temperature Setpoint_**  
 >Setpoint used for all PID calculations
 
 
 **Methods**
->**_setpoint(\*\*kwargs)_** 
+>**_setpoint(\*\*kwargs)_**  
 >Sets the PID controller to target a specific temperature or hold a constant duty cycle
 >
 >Keyword Arguments:
@@ -32,7 +32,7 @@ PID controller.  Accepts temperature readings as input and outputs a duty cycle.
 >
 >If no arguments are given return the current setpoint
 
->**_read_temp()_**
+>**_read_temp()_**  
 >Return the current temperature reading
 
->**_update()_**
+>**_update()_**  

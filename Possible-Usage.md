@@ -12,11 +12,16 @@ The vessel should be the primary interface for interacting with the brewery.
 PID controller.  Accepts temperature readings as input and outputs a duty cycle.
 
 >**Attributes:**
+>* Input Channel
+>* Output Channel
 >* PID Gains -> {'Kp': 0.0, 'Ki': 0.0, 'Kd': 0.0,}
 >* Output Limits -> {'min': 0, 'max': 100}
 >* Previous Input Value
 >* Temperature Setpoint
 >* Error (setpoint - current temperature)
+
+>**Methods**
+
 
 ## Desired Usage
     # create a PID object

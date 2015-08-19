@@ -1,5 +1,5 @@
 [[Home|Home]]
 [[Usage Information|Possible-Usage]]
-* [[Components|Components]]
-  * [[PID|PID]]
-  * [[Vessels|Vessels]]
+* Components
+  * [[PID|componants/PID]]
+  * [[Vessels|componants/Vessels]]

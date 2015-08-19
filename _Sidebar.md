@@ -1,5 +1,8 @@
-[[Home|Home]]
-[[Usage Information|Possible-Usage]]
+* [[Home|Home]]
+* [[Usage Information|Usage]]
 * Components
-  * [[PID|componants/PID]]
-  * [[Vessels|componants/Vessels]]
+  * [[PID Class|PID]]
+  * [[Vessel Class|Vessel]]
+  * [[Heat Class|Heat]]
+  * [[Pump Class|Pump]]
+  * [[Volume Class|Volume]]
